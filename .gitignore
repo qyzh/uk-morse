@@ -12,7 +12,6 @@ playwright-report
 graphify-out/
 tests/e2e/
 playwright.config.ts
-.github/
 playwright-report/
 test-results/
 trace/
